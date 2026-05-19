@@ -6,7 +6,7 @@
 
 ## 라이브 데모
 
-배포 후 URL 추가 예정.
+**⚡ https://seoyoon-bootcamp-landing.vercel.app/**
 
 ## 클라이언트 가정 브리프
 
