@@ -1,0 +1,55 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #0a0a0f;
+  --color-ink-soft: #15151c;
+  --color-line: #2a2a35;
+  --color-white-soft: #f0f0f5;
+  --color-electric: #c9ff3e;
+  --color-violet: #a259ff;
+  --color-pink: #ff3ea5;
+  --color-cyan: #3eeeff;
+}
+
+html, body {
+  background: #0a0a0f;
+  color: white;
+  font-family:
+    "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    system-ui, Roboto, sans-serif;
+  font-feature-settings: "ss05" on, "ss07" on, "ss08" on;
+}
+
+::selection {
+  background: #c9ff3e;
+  color: #0a0a0f;
+}
+
+.glow-electric {
+  text-shadow: 0 0 24px rgba(201, 255, 62, 0.45);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #c9ff3e 0%, #3eeeff 50%, #a259ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gradient-border {
+  position: relative;
+  background:
+    linear-gradient(#0a0a0f, #0a0a0f) padding-box,
+    linear-gradient(135deg, #c9ff3e, #3eeeff, #a259ff) border-box;
+  border: 1px solid transparent;
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.65; }
+}
+
+.pulse {
+  animation: pulse-soft 2s ease-in-out infinite;
+}
